@@ -5908,7 +5908,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     document.getElementById('no-ticket-modal').classList.remove('show');
     const name=userProfile?.displayName||'Player';
     myAvatar=userProfile?.avatar||myAvatar;
-    startSolo(name,10);
+    startSolo(name,8);
   });
   document.getElementById('btn-ticket-earned-ok').addEventListener('click',()=>{
     document.getElementById('ticket-earned-modal').classList.remove('show');
@@ -5935,12 +5935,12 @@ document.addEventListener('DOMContentLoaded',()=>{
   document.getElementById('btn-quick-play').addEventListener('click',()=>{
     const name = userProfile?.displayName || 'Player';
     myAvatar = userProfile?.avatar || myAvatar;
-    startSolo(name, 10);
+    startSolo(name, 8);
   });
   document.getElementById('btn-quick-play-tab')?.addEventListener('click',()=>{
     // Name typed on the Quick Play tab; myAvatar already holds the profile avatar or the one picked on that tab
     const name = document.getElementById('inp-name-quick')?.value.trim() || userProfile?.displayName || 'Player';
-    startSolo(name, 10);
+    startSolo(name, 8);
   });
 
   // ── SAS queue data from server
